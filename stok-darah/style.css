@@ -1,0 +1,541 @@
+/* ==========================================================
+   Sistem Stok Darah — style.css
+   ========================================================== */
+:root{
+  --isi:
+}
+/* ---------- 2. Dasar ---------- */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: #f3f4f6;
+  color: #1b1d22;
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+h2 {
+  font-size: 17.6px;
+  margin: 20px 0 12px;
+}
+
+.pudar {
+  color: #5f6570;
+  font-size: 14.4px;
+}
+
+.kartu {
+  background: #ffffff;
+  border: 1px solid #e1e3e8;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+/* ---------- 3. Form, tombol, pesan ---------- */
+label {
+  display: block;
+  font-size: 14.4px;
+  font-weight: 600;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  margin-top: 5.6px;
+  padding: 9.6px 12px;
+  border: 1px solid #e1e3e8;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1b1d22;
+  font: inherit;
+  font-weight: 400;
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #b3202a;
+  outline-offset: 2px;
+}
+
+/* Dipakai untuk <button> maupun <a> */
+.tombol {
+  display: inline-block;
+  padding: 9.6px 17.6px;
+  border: 1px solid #b3202a;
+  border-radius: 6px;
+  background: #b3202a;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.tombol:hover {
+  filter: brightness(.9);
+}
+
+.tombol.garis {
+  background: transparent;
+  color: #1b1d22;
+  border-color: #e1e3e8;
+}
+
+.tombol.bahaya {
+  background: transparent;
+  color: #b3202a;
+  border-color: #b3202a;
+}
+
+.tombol.kecil {
+  padding: 4.8px 10.4px;
+  font-size: 13.6px;
+}
+
+.tombol.penuh {
+  width: 100%;
+}
+
+.error {
+  min-height: 1.3em;
+  color: #b3202a;
+  font-size: 14.4px;
+}
+
+.notif {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 14.72px;
+  font-weight: 600;
+}
+
+.notif.sukses {
+  background: #e1f3e8;
+  color: #1f7a47;
+}
+
+.notif.galat {
+  background: #fbe9ea;
+  color: #b3202a;
+}
+
+/* ---------- 4. Halaman login ---------- */
+.login {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+
+.login-kartu {
+  width: 100%;
+  max-width: 380px;
+  display: grid;
+  gap: 16px;
+  text-align: center;
+}
+
+.login-kartu label {
+  text-align: left;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto;
+  fill: #b3202a;
+}
+
+/* ---------- 5. Layout halaman: bar atas, logo, menu ---------- */
+.bar-atas {
+  background: #333;
+  color: #fff;
+  font-size: 15px;          /* biarkan sesuai ukuran yang sudah kamu pakai */
+  min-height: 52px;         /* tinggi bar, ubah sesukamu */
+  display: flex;
+  align-items: center;      /* isi bar ke tengah secara vertikal */
+}
+
+.bar-atas-isi {
+  width: 100%;              /* wajib, supaya kiri-kanan tetap di pojok */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  max-width: none;
+  margin: 0;
+  padding: 0 24px;          /* atas-bawah 0, kiri-kanan 24px */
+}
+
+.bar-kanan {
+  display: flex;
+  gap: 17.6px;
+  margin-left: auto;
+}
+
+.bar-atas a {
+  color: #ff7a82;
+  text-decoration: none;
+}
+
+.bar-atas a:hover {
+  text-decoration: underline;
+}
+
+.bar-kanan a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5.6px;
+  color: #fff;
+}
+
+.bar-kanan svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.kepala {
+  background: #ffffff;
+  border-bottom: 1px solid #e1e3e8;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .05);
+}
+
+.logo-tengah {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9.6px;
+  padding: 24px 16px 20px;
+  color: #1b1d22;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.logo-tengah svg {
+  width: 32px;
+  height: 32px;
+  fill: #b3202a;
+  flex-shrink: 0;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6.4px 28px;
+  padding: 13.6px 16px;
+  border-top: 1px solid #e1e3e8;
+}
+
+.menu a {
+  color: #1b1d22;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: #b3202a;
+}
+
+.menu a.aktif {
+  color: #b3202a;
+}
+
+.konten {
+  padding: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.judul-halaman {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+/* ---------- 6. Beranda: ringkasan, filter, tabel ---------- */
+.ringkasan {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.ringkasan .kartu {
+  display: grid;
+  gap: 2.4px;
+}
+
+.ringkasan strong {
+  font-size: 30.4px;
+  line-height: 1.1;
+}
+
+.filter {
+  display: grid;
+  grid-template-columns: 1fr 200px auto;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.filter input,
+.filter select {
+  margin-top: 0;
+}
+
+.tabel-bungkus {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.72px;
+}
+
+th,
+td {
+  padding: 11.2px 9.6px;
+  text-align: left;
+  border-bottom: 1px solid #e1e3e8;
+  white-space: nowrap;
+}
+
+th {
+  color: #5f6570;
+  font-weight: 600;
+  font-size: 13.6px;
+}
+
+.aksi .tombol {
+  margin-right: 4.8px;
+}
+
+.aksi form {
+  display: inline;
+}
+
+.kosong {
+  text-align: center;
+  color: #5f6570;
+  padding: 32px;
+}
+
+.lencana {
+  display: inline-block;
+  padding: 1.6px 8.8px;
+  border-radius: 999px;
+  background: #fbe9ea;
+  color: #b3202a;
+  font-weight: 700;
+  font-size: 13.6px;
+}
+
+/* ---------- 7. Detail & form ---------- */
+.detail {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 12px 16px;
+  margin-bottom: 24px;
+}
+
+.detail dt {
+  color: #5f6570;
+}
+
+.detail dd {
+  font-weight: 600;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 900px;
+}
+
+.form .lebar,
+.form .aksi-form {
+  grid-column: 1 / -1;
+}
+
+.aksi-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9.6px;
+  margin-top: 8px;
+}
+
+.pilih-bulan {
+  max-width: 220px;
+}
+
+/* ---------- 8. Profil ---------- */
+.profil-atas {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #b3202a;
+  color: #fff;
+  font-size: 22.4px;
+  font-weight: 700;
+}
+
+/* ---------- 9. Stok darah (isi kartu = tinggi stok) ---------- */
+.grid-stok {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.stok {
+  --isi: 0%;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(to top, #e1f3e8 var(--isi), #ffffff var(--isi));
+}
+
+.stok.menipis {
+  background: linear-gradient(to top, #fbe9ea var(--isi), #ffffff var(--isi));
+}
+
+.stok .golongan {
+  font-size: 32px;
+  font-weight: 800;
+  color: #b3202a;
+  line-height: 1;
+}
+
+.stok .jumlah {
+  font-size: 18.4px;
+  font-weight: 700;
+}
+
+.stok .status {
+  font-size: 13.6px;
+  font-weight: 600;
+  color: #1f7a47;
+}
+
+.stok.menipis .status {
+  color: #ffcc01;
+}
+.stok.habis .status{
+  color: #b3202a;
+}
+/* ---------- 10. Responsif (HP) ---------- */
+@media (max-width: 800px) {
+  .bar-atas-isi {
+    justify-content: center;
+    text-align: center;
+    padding: 8px 16px;
+  }
+
+  .logo-tengah {
+    font-size: 24px;
+    padding: 16px;
+  }
+
+  .logo-tengah svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .menu {
+    gap: 6.4px 17.6px;
+  }
+
+  .konten {
+    padding: 16px;
+  }
+
+  .filter,
+  .form {
+    grid-template-columns: 1fr;
+  }
+
+  .detail {
+    grid-template-columns: 1fr;
+    gap: 1.6px;
+  }
+
+  .detail dd {
+    margin-bottom: 9.6px;
+  }
+}
+
+/* ---------- 11. Logo & latar halaman login ---------- */
+.logo-gambar { height: 90px; margin: 0 auto; }
+.logo-tengah img { height: 44px; }
+.login { background: #fcf0f0 url(latar.jpg) center / cover; }
+
+/* ---------- 12. Profil web & beranda user ---------- */
+html { scroll-behavior: smooth; }
+.jadwal-aktif { margin-bottom: 16px; }
+
+/* Beranda user */
+.beranda-user .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 28px; padding: 32px; border-radius: 16px; background: #b3202a; color: #fff; }
+.tetes { width: 110px; height: 110px; margin: 12px; display: grid; place-items: center; background: #fff; border-radius: 0 50% 50% 50%; transform: rotate(45deg); }
+.tetes b { transform: rotate(-45deg); font-size: 40px; color: #b3202a; }
+.hero-teks { flex: 1; min-width: 220px; }
+.beranda-user .hero h1 { font-size: 28px; }
+.beranda-user .hero .tombol { margin-top: 14px; background: #fff; color: #b3202a; border-color: #fff; }
+.alur { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; list-style: none; padding: 0; counter-reset: langkah; }
+.alur li { counter-increment: langkah; border-top: 4px solid #b3202a; }
+.alur li::before { content: counter(langkah); display: block; font-size: 28px; font-weight: 800; color: #b3202a; }
+.beranda-user section { scroll-margin-top: 16px; }
+.syarat { padding-left: 20px; }
+
+/* Profil web */
+.profil-web .hero { background: #6e0f16 url(latar.svg) center / cover; color: #fff; text-align: center; padding: 96px 16px; }
+.profil-web .hero h1 { font-size: 40px; line-height: 1.2; }
+.profil-web .hero p { max-width: 520px; margin: 14px auto 24px; }
+.profil-web .hero .tombol { background: #fff; border-color: #fff; color: #b3202a; margin: 4px; }
+.kolom { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+.kolom .kartu { border-top: 4px solid #b3202a; }
+.profil-web section { margin-bottom: 40px; }
+.profil-web section ul { padding-left: 20px; }
+.profil-web footer { background: #333; color: #fff; text-align: center; padding: 24px 16px; font-size: 14px; }
+
+@media (max-width: 800px) {
+  .logo-tengah img { height: 32px; }
+}
